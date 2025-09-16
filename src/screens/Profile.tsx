@@ -75,7 +75,6 @@ export default function Profile() {
     ]);
   }
 
-  // keep edit button inside the screen (right side of name)
 
   return (
     <View style={styles.container}>
